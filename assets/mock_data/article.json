@@ -1,0 +1,59 @@
+{
+  "status": "success",
+  "data": [
+    {
+      "id": "doc-101",
+      "title": "Panduan Kurikulum: Pengenalan KodyBlocksJR",
+      "category": "Kurikulum & Tools",
+      "author": "Sylvia Syamira Putri",
+      "content": "# KodyBlocksJR Dasar\n\nKodyBlocksJR adalah tool *custom block-based* dari KodingYuk. Tool ini dirancang khusus agar anak-anak lebih mudah memahami logika pemrograman visual.\n\n## Cara Menggunakan\n\n1. Buka aplikasi KodyBlocksJR.\n2. Pilih mode *Explorer*.\n3. Drag-and-drop blok instruksi ke *workspace*.\n\n## Tips Mengajar\n\n- Mulai dengan blok **gerak** sebelum ke blok **kondisi**.\n- Gunakan analogi kehidupan nyata agar murid lebih mudah paham.\n- Pastikan setiap murid punya giliran mencoba secara mandiri.\n\n## Pembaruan Modul\n\nPastikan selalu mengecek pembaruan modul di setiap sesi kelas. Update rutin tersedia di portal internal KodingYuk.\n\n```\n// Contoh pseudocode blok KodyBlocksJR\nWHEN flag_clicked:\n  MOVE forward 10 steps\n  IF touching_wall:\n    TURN 180 degrees\n```\n\n> **Catatan:** KodyBlocksJR saat ini hanya tersedia untuk kelas offline. Versi web sedang dalam pengembangan.",
+      "tags": ["kurikulum", "kodyblocksjr", "pengantar", "block-based"],
+      "last_updated": "2026-04-20T10:00:00Z"
+    },
+    {
+      "id": "doc-102",
+      "title": "SOP Penggunaan Dashboard Rakit & KY-Credits",
+      "category": "Sistem Internal",
+      "author": "Aril",
+      "content": "# Panduan Rakit untuk Intern\n\nSetiap intern **wajib** melakukan update *task* mingguan di dashboard Rakit.\n\n## Langkah Update Task\n\n1. Login ke **dashboard.rakit.kodingyuk.id** menggunakan akun KodingYuk kamu.\n2. Klik menu **\"My Tasks\"** di sidebar kiri.\n3. Temukan task yang sudah selesai.\n4. Ubah status dari `In Progress` menjadi `Done`.\n5. Tambahkan komentar singkat tentang hasil kerja kamu.\n\n## Sistem Reward: KY-Credits\n\nAkumulasi *task* yang selesai akan dikonversi menjadi **KY-Credits**.\n\n| Jenis Task | Kredit |  \n|---|---|\n| Task Harian | 5 KY-Credits |\n| Task Mingguan | 20 KY-Credits |\n| Task Proyek | 50 KY-Credits |\n\nCredits ini nantinya bisa ditukarkan dengan berbagai *benefit* internal.\n\n## Penting!\n\nPastikan status *task* diubah ke `Done` agar sistem dapat menghitung poin secara otomatis. Task yang tidak diupdate sebelum **Jumat 17:00 WIB** tidak akan dihitung pada minggu tersebut.",
+      "tags": ["rakit", "ky-credits", "intern", "dashboard"],
+      "last_updated": "2026-04-25T14:30:00Z"
+    },
+    {
+      "id": "doc-103",
+      "title": "Prosedur Penjadwalan & Konfirmasi Trainer",
+      "category": "SOP & Operasional",
+      "author": "Khalda Khairunnisa",
+      "content": "# SOP Penjadwalan\n\nJadwal mengajar akan didistribusikan setiap minggu oleh tim Operasional.\n\n## Timeline Konfirmasi\n\n- **Senin - Rabu:** Draft jadwal disusun oleh tim Operasional.\n- **Kamis (Maksimal 17:00 WIB):** Trainer wajib mengonfirmasi ketersediaan di platform.\n- **Jumat:** Finalisasi jadwal dan distribusi ke semua Trainer.\n- **Sabtu - Minggu:** Periode mengajar berlangsung.\n\n## Cara Konfirmasi\n\n1. Buka platform penjadwalan di **jadwal.kodingyuk.id**.\n2. Login dengan akun Trainer kamu.\n3. Klik **\"Konfirmasi Jadwal Minggu Ini\"**.\n4. Centang sesi yang bisa kamu hadiri.\n5. Klik **Simpan**.\n\n## Jika Berhalangan\n\nJika berhalangan hadir:\n- Segera infokan ke grup koordinasi Trainer **minimal H-1**.\n- Hubungi langsung PIC Operasional untuk penggantian.\n- Jangan tunggu sampai hari H!\n\n> **Kebijakan:** Lebih dari 2x tidak konfirmasi tanpa alasan dalam sebulan akan berdampak pada evaluasi Trainer.",
+      "tags": ["jadwal", "trainer", "operasional", "sop"],
+      "last_updated": "2026-04-28T09:15:00Z"
+    },
+    {
+      "id": "doc-104",
+      "title": "Panduan Integrasi Robot Kiro di Kelas",
+      "category": "Kurikulum & Tools",
+      "author": "Sylvia Syamira Putri",
+      "content": "# Menggunakan Robot Kiro di Kelas\n\nKiro adalah robot edukasi yang diintegrasikan dengan KodyBlocksJR untuk pembelajaran robotika dasar.\n\n## Persiapan Sebelum Kelas\n\n- [ ] Pastikan baterai Kiro terisi penuh (minimal 80%).\n- [ ] Test koneksi Bluetooth antara tablet dan Kiro.\n- [ ] Siapkan *track* atau arena sesuai modul yang akan diajarkan.\n\n## Menghubungkan Kiro ke KodyBlocksJR\n\n1. Nyalakan Kiro dengan tombol di bagian bawah.\n2. Buka KodyBlocksJR dan pilih **\"Connect Device\"**.\n3. Pilih **\"Kiro\"** dari daftar perangkat Bluetooth.\n4. Tunggu hingga indikator hijau muncul di aplikasi.\n\n## Troubleshooting\n\n### Kiro tidak terdeteksi\n- Restart Bluetooth di tablet.\n- Pastikan Kiro dalam mode *pairing* (lampu biru berkedip).\n\n### Kiro tidak merespons perintah\n- Cek apakah baterai masih cukup.\n- Restart Kiro dan sambungkan ulang.\n\n## Penyimpanan Setelah Kelas\n\nSetelah kelas selesai, **wajib** mengisi form kondisi Kiro di [form.kodingyuk.id/kiro-report](http://form.kodingyuk.id/kiro-report).",
+      "tags": ["kiro", "robot", "kurikulum", "kodyblocksjr", "hardware"],
+      "last_updated": "2026-05-01T08:00:00Z"
+    },
+    {
+      "id": "doc-105",
+      "title": "Panduan Onboarding Intern Baru",
+      "category": "Sistem Internal",
+      "author": "Aril",
+      "content": "# Selamat Datang di KodingYuk! 🎉\n\nDokumen ini adalah panduan pertama yang harus kamu baca sebagai intern baru.\n\n## Checklist Hari Pertama\n\n- [ ] Buat akun di **dashboard.rakit.kodingyuk.id**.\n- [ ] Bergabung ke grup WhatsApp koordinasi intern.\n- [ ] Perkenalkan diri di channel `#perkenalan` di Discord KodingYuk.\n- [ ] Baca dokumen SOP KY-Credits.\n- [ ] Setup akun email `nama@kodingyuk.id`.\n\n## Tools yang Digunakan\n\n| Tool | Fungsi | Link |\n|---|---|---|\n| Rakit | Task management | dashboard.rakit.kodingyuk.id |\n| KY-Wiki | Dokumentasi internal | wiki.kodingyuk.id |\n| Discord | Komunikasi tim | discord.gg/kodingyuk |\n| Notion | Catatan & brief | notion.kodingyuk.id |\n\n## Kontak Penting\n\n- **Head Intern:** Aril (`aril@kodingyuk.id`)\n- **Tim Operasional:** Khalda (`khalda@kodingyuk.id`)\n- **Kurikulum:** Sylvia (`sylvia@kodingyuk.id`)\n\n---\n\nJangan ragu bertanya ya! Semua pernah jadi baru kok. 😊",
+      "tags": ["onboarding", "intern", "checklist", "panduan"],
+      "last_updated": "2026-05-02T07:30:00Z"
+    },
+    {
+      "id": "doc-106",
+      "title": "SOP Administrasi & Laporan Bulanan Trainer",
+      "category": "SOP & Operasional",
+      "author": "Khalda Khairunnisa",
+      "content": "# Administrasi Bulanan Trainer\n\nSetiap Trainer wajib melengkapi administrasi bulanan sebagai bagian dari evaluasi kinerja.\n\n## Dokumen yang Wajib Dikumpulkan\n\n1. **Laporan Sesi Mengajar** — diisi setelah setiap sesi kelas.\n2. **Rekap Kehadiran Murid** — export dari platform penjadwalan.\n3. **Catatan Progress Murid** — per murid, minimal 3 poin per bulan.\n4. **Form Evaluasi Diri** — refleksi pengajaran bulan berjalan.\n\n## Deadline\n\nSemua dokumen **wajib** dikumpulkan paling lambat **tanggal 5 bulan berikutnya** via link yang dikirim oleh tim Operasional.\n\n## Format Laporan Sesi\n\n```\nNama Trainer   : ...\nTanggal Sesi   : ...\nJumlah Murid   : ...\nMateri         : ...\nKendala        : ...\nRencana Sesi Berikutnya : ...\n```\n\n## Konsekuensi Keterlambatan\n\nLaporan yang terlambat akan mempengaruhi **KY-Credits** dan proses perpanjangan kontrak Trainer.",
+      "tags": ["administrasi", "laporan", "trainer", "bulanan", "sop"],
+      "last_updated": "2026-04-30T16:00:00Z"
+    }
+  ]
+}

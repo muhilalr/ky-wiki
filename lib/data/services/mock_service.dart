@@ -23,13 +23,13 @@ class MockService {
 
   // ── Articles ────────────────────────────────────────────────────────────────
 
-  /// Muat semua artikel dari assets/mock_data/articles.json.
+  /// Muat semua artikel dari assets/mock_data/article.json.
   Future<List<ArticleModel>> fetchArticles() async {
     await Future.delayed(_fakeDelay);
 
     try {
       final jsonString = await rootBundle.loadString(
-        'assets/mock_data/articles.json',
+        'assets/mock_data/article.json',
       );
       final Map<String, dynamic> decoded = jsonDecode(jsonString);
 

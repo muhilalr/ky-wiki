@@ -6,7 +6,7 @@
       "title": "Panduan Kurikulum: Pengenalan KodyBlocksJR",
       "category": "Kurikulum & Tools",
       "author": "Sylvia Syamira Putri",
-      "content": "# KodyBlocksJR Dasar\n\nKodyBlocksJR adalah tool *custom block-based* dari KodingYuk. Tool ini dirancang khusus agar anak-anak lebih mudah memahami logika pemrograman visual.\n\n## Cara Menggunakan\n\n1. Buka aplikasi KodyBlocksJR.\n2. Pilih mode *Explorer*.\n3. Drag-and-drop blok instruksi ke *workspace*.\n\n## Tips Mengajar\n\n- Mulai dengan blok **gerak** sebelum ke blok **kondisi**.\n- Gunakan analogi kehidupan nyata agar murid lebih mudah paham.\n- Pastikan setiap murid punya giliran mencoba secara mandiri.\n\n## Pembaruan Modul\n\nPastikan selalu mengecek pembaruan modul di setiap sesi kelas. Update rutin tersedia di portal internal KodingYuk.\n\n```\n// Contoh pseudocode blok KodyBlocksJR\nWHEN flag_clicked:\n  MOVE forward 10 steps\n  IF touching_wall:\n    TURN 180 degrees\n```\n\n> **Catatan:** KodyBlocksJR saat ini hanya tersedia untuk kelas offline. Versi web sedang dalam pengembangan.",
+      "content": "# KodyBlocksJR Dasar\n\nKodyBlocksJR adalah tool *custom block-based* dari KodingYuk. Tool ini dirancang khusus agar anak-anak lebih mudah memahami logika pemrograman visual.\n\n## Cara Menggunakan\n1. Buka aplikasi KodyBlocksJR.\n2. Pilih mode *Explorer*.\n3. Drag-and-drop blok instruksi ke *workspace*.\n\nPastikan selalu mengecek pembaruan modul di setiap sesi kelas.",
       "tags": ["kurikulum", "kodyblocksjr", "pengantar", "block-based"],
       "last_updated": "2026-04-20T10:00:00Z"
     },
@@ -15,7 +15,7 @@
       "title": "SOP Penggunaan Dashboard Rakit & KY-Credits",
       "category": "Sistem Internal",
       "author": "Aril",
-      "content": "# Panduan Rakit untuk Intern\n\nSetiap intern **wajib** melakukan update *task* mingguan di dashboard Rakit.\n\n## Langkah Update Task\n\n1. Login ke **dashboard.rakit.kodingyuk.id** menggunakan akun KodingYuk kamu.\n2. Klik menu **\"My Tasks\"** di sidebar kiri.\n3. Temukan task yang sudah selesai.\n4. Ubah status dari `In Progress` menjadi `Done`.\n5. Tambahkan komentar singkat tentang hasil kerja kamu.\n\n## Sistem Reward: KY-Credits\n\nAkumulasi *task* yang selesai akan dikonversi menjadi **KY-Credits**.\n\n| Jenis Task | Kredit |  \n|---|---|\n| Task Harian | 5 KY-Credits |\n| Task Mingguan | 20 KY-Credits |\n| Task Proyek | 50 KY-Credits |\n\nCredits ini nantinya bisa ditukarkan dengan berbagai *benefit* internal.\n\n## Penting!\n\nPastikan status *task* diubah ke `Done` agar sistem dapat menghitung poin secara otomatis. Task yang tidak diupdate sebelum **Jumat 17:00 WIB** tidak akan dihitung pada minggu tersebut.",
+      "content": "# Panduan Rakit untuk Intern\n\nSetiap intern wajib melakukan update *task* mingguan di dashboard Rakit. \n\n## Sistem Reward (KY-Credits)\nAkumulasi *task* yang selesai akan dikonversi menjadi **KY-Credits**. Credits ini nantinya bisa ditukarkan dengan berbagai *benefit* internal. Pastikan status *task* diubah ke `Done` agar sistem dapat menghitung poin secara otomatis.",
       "tags": ["rakit", "ky-credits", "intern", "dashboard"],
       "last_updated": "2026-04-25T14:30:00Z"
     },
@@ -24,36 +24,72 @@
       "title": "Prosedur Penjadwalan & Konfirmasi Trainer",
       "category": "SOP & Operasional",
       "author": "Khalda Khairunnisa",
-      "content": "# SOP Penjadwalan\n\nJadwal mengajar akan didistribusikan setiap minggu oleh tim Operasional.\n\n## Timeline Konfirmasi\n\n- **Senin - Rabu:** Draft jadwal disusun oleh tim Operasional.\n- **Kamis (Maksimal 17:00 WIB):** Trainer wajib mengonfirmasi ketersediaan di platform.\n- **Jumat:** Finalisasi jadwal dan distribusi ke semua Trainer.\n- **Sabtu - Minggu:** Periode mengajar berlangsung.\n\n## Cara Konfirmasi\n\n1. Buka platform penjadwalan di **jadwal.kodingyuk.id**.\n2. Login dengan akun Trainer kamu.\n3. Klik **\"Konfirmasi Jadwal Minggu Ini\"**.\n4. Centang sesi yang bisa kamu hadiri.\n5. Klik **Simpan**.\n\n## Jika Berhalangan\n\nJika berhalangan hadir:\n- Segera infokan ke grup koordinasi Trainer **minimal H-1**.\n- Hubungi langsung PIC Operasional untuk penggantian.\n- Jangan tunggu sampai hari H!\n\n> **Kebijakan:** Lebih dari 2x tidak konfirmasi tanpa alasan dalam sebulan akan berdampak pada evaluasi Trainer.",
+      "content": "# SOP Penjadwalan\n\nJadwal mengajar akan didistribusikan setiap minggu oleh tim Operasional.\n\n### Timeline Konfirmasi\n- **Senin - Rabu:** Draft jadwal disusun.\n- **Kamis (Maksimal 17:00 WIB):** Trainer wajib mengonfirmasi ketersediaan di platform.\n- **Jumat:** Finalisasi jadwal.\n\nJika berhalangan, segera infokan ke grup koordinasi Trainer.",
       "tags": ["jadwal", "trainer", "operasional", "sop"],
       "last_updated": "2026-04-28T09:15:00Z"
     },
     {
       "id": "doc-104",
-      "title": "Panduan Integrasi Robot Kiro di Kelas",
+      "title": "Setup Hardware: Menghubungkan Robot Kiro",
       "category": "Kurikulum & Tools",
-      "author": "Sylvia Syamira Putri",
-      "content": "# Menggunakan Robot Kiro di Kelas\n\nKiro adalah robot edukasi yang diintegrasikan dengan KodyBlocksJR untuk pembelajaran robotika dasar.\n\n## Persiapan Sebelum Kelas\n\n- [ ] Pastikan baterai Kiro terisi penuh (minimal 80%).\n- [ ] Test koneksi Bluetooth antara tablet dan Kiro.\n- [ ] Siapkan *track* atau arena sesuai modul yang akan diajarkan.\n\n## Menghubungkan Kiro ke KodyBlocksJR\n\n1. Nyalakan Kiro dengan tombol di bagian bawah.\n2. Buka KodyBlocksJR dan pilih **\"Connect Device\"**.\n3. Pilih **\"Kiro\"** dari daftar perangkat Bluetooth.\n4. Tunggu hingga indikator hijau muncul di aplikasi.\n\n## Troubleshooting\n\n### Kiro tidak terdeteksi\n- Restart Bluetooth di tablet.\n- Pastikan Kiro dalam mode *pairing* (lampu biru berkedip).\n\n### Kiro tidak merespons perintah\n- Cek apakah baterai masih cukup.\n- Restart Kiro dan sambungkan ulang.\n\n## Penyimpanan Setelah Kelas\n\nSetelah kelas selesai, **wajib** mengisi form kondisi Kiro di [form.kodingyuk.id/kiro-report](http://form.kodingyuk.id/kiro-report).",
-      "tags": ["kiro", "robot", "kurikulum", "kodyblocksjr", "hardware"],
-      "last_updated": "2026-05-01T08:00:00Z"
+      "author": "Aril",
+      "content": "# Setup Robot Kiro\n\nKiro adalah maskot utama kita sekaligus modul robotik yang akan dirakit oleh siswa.\n\n## Langkah Koneksi (Bluetooth)\n1. Nyalakan *power switch* pada Kiro.\n2. Buka KodyBlocksJR dan klik ikon *Connect*.\n3. Pilih *device* dengan awalan `KIRO_BT_...`.\n4. Jika LED indikator berubah menjadi hijau, Kiro siap menerima perintah logika.",
+      "tags": ["kiro", "robotics", "hardware", "bluetooth"],
+      "last_updated": "2026-04-21T11:20:00Z"
     },
     {
       "id": "doc-105",
-      "title": "Panduan Onboarding Intern Baru",
-      "category": "Sistem Internal",
-      "author": "Aril",
-      "content": "# Selamat Datang di KodingYuk! 🎉\n\nDokumen ini adalah panduan pertama yang harus kamu baca sebagai intern baru.\n\n## Checklist Hari Pertama\n\n- [ ] Buat akun di **dashboard.rakit.kodingyuk.id**.\n- [ ] Bergabung ke grup WhatsApp koordinasi intern.\n- [ ] Perkenalkan diri di channel `#perkenalan` di Discord KodingYuk.\n- [ ] Baca dokumen SOP KY-Credits.\n- [ ] Setup akun email `nama@kodingyuk.id`.\n\n## Tools yang Digunakan\n\n| Tool | Fungsi | Link |\n|---|---|---|\n| Rakit | Task management | dashboard.rakit.kodingyuk.id |\n| KY-Wiki | Dokumentasi internal | wiki.kodingyuk.id |\n| Discord | Komunikasi tim | discord.gg/kodingyuk |\n| Notion | Catatan & brief | notion.kodingyuk.id |\n\n## Kontak Penting\n\n- **Head Intern:** Aril (`aril@kodingyuk.id`)\n- **Tim Operasional:** Khalda (`khalda@kodingyuk.id`)\n- **Kurikulum:** Sylvia (`sylvia@kodingyuk.id`)\n\n---\n\nJangan ragu bertanya ya! Semua pernah jadi baru kok. 😊",
-      "tags": ["onboarding", "intern", "checklist", "panduan"],
-      "last_updated": "2026-05-02T07:30:00Z"
+      "title": "Alur Klaim Reimbursement & Transport Trainer",
+      "category": "SOP & Operasional",
+      "author": "Dinda Priscilla",
+      "content": "# Reimbursement Keuangan\n\nUntuk pengeluaran terkait operasional kelas (seperti pembelian material mendadak atau transport *offline*), klaim dapat diajukan ke tim Finance.\n\n**Syarat Klaim:**\n- Nota/Struk asli difoto dengan jelas.\n- Form klaim diisi paling lambat tanggal 25 setiap bulannya.\n- Pencairan dilakukan bersamaan dengan *payroll* di awal bulan berikutnya.",
+      "tags": ["finance", "reimbursement", "trainer", "transport"],
+      "last_updated": "2026-04-18T08:00:00Z"
     },
     {
       "id": "doc-106",
-      "title": "SOP Administrasi & Laporan Bulanan Trainer",
-      "category": "SOP & Operasional",
+      "title": "Brand Guidelines & Identitas Marketing",
+      "category": "Sistem Internal",
+      "author": "Siti Nurhanisa",
+      "content": "# KodingYuk Brand Guidelines\n\nPenting bagi semua tim untuk menjaga konsistensi identitas merek kita.\n\n1. **Maskot:** Namanya adalah **Kiro**, tolong jangan sebut atau tulis dengan nama lama.\n2. **Platform Trainer:** Untuk *branding* yang berhadapan dengan luar/publik, selalu arahkan ke ekosistem `trainer.kodingyuk.id`. Pisahkan identitas ini dari dashboard internal Rakit.",
+      "tags": ["marketing", "branding", "kiro", "pedoman"],
+      "last_updated": "2026-04-15T13:45:00Z"
+    },
+    {
+      "id": "doc-107",
+      "title": "Definisi Role: Product Development",
+      "category": "Sistem Internal",
+      "author": "Aril",
+      "content": "# Job Description: Product Development\n\nPerlu diluruskan untuk seluruh tim, bahwa divisi *Product Development* di KodingYuk berfungsi sebagai **Product Strategist**.\n\nFokus utamanya adalah riset pasar, menyusun strategi kurikulum, dan merancang *roadmap* fitur edukasi, **bukan** sebagai *Engineer* atau yang melakukan *coding* langsung. Tim Engineer terpisah di bawah divisi IT.",
+      "tags": ["role", "product-development", "strategi", "hr"],
+      "last_updated": "2026-04-27T10:30:00Z"
+    },
+    {
+      "id": "doc-108",
+      "title": "Akses Jaringan Zero Trust (NetBird) ke ERP Odoo",
+      "category": "Sistem Internal",
+      "author": "Aril",
+      "content": "# Panduan Akses ERP Internal\n\nUntuk alasan keamanan, sistem utama kita (`erp.kodingyuk.id`) tidak bisa diakses dari internet publik secara langsung.\n\n**Langkah Akses:**\n1. Install *client* NetBird di perangkat masing-masing.\n2. Login menggunakan akun email KodingYuk (SSO).\n3. Pastikan status koneksi NetBird `Connected`.\n4. Buka URL ERP di browser. Jika lupa *password*, hubungi IT Lead.",
+      "tags": ["it", "netbird", "odoo", "security", "zero-trust"],
+      "last_updated": "2026-04-26T16:00:00Z"
+    },
+    {
+      "id": "doc-109",
+      "title": "Panduan Kelas: Hybrid Robotics Camp",
+      "category": "Kurikulum & Tools",
       "author": "Khalda Khairunnisa",
-      "content": "# Administrasi Bulanan Trainer\n\nSetiap Trainer wajib melengkapi administrasi bulanan sebagai bagian dari evaluasi kinerja.\n\n## Dokumen yang Wajib Dikumpulkan\n\n1. **Laporan Sesi Mengajar** — diisi setelah setiap sesi kelas.\n2. **Rekap Kehadiran Murid** — export dari platform penjadwalan.\n3. **Catatan Progress Murid** — per murid, minimal 3 poin per bulan.\n4. **Form Evaluasi Diri** — refleksi pengajaran bulan berjalan.\n\n## Deadline\n\nSemua dokumen **wajib** dikumpulkan paling lambat **tanggal 5 bulan berikutnya** via link yang dikirim oleh tim Operasional.\n\n## Format Laporan Sesi\n\n```\nNama Trainer   : ...\nTanggal Sesi   : ...\nJumlah Murid   : ...\nMateri         : ...\nKendala        : ...\nRencana Sesi Berikutnya : ...\n```\n\n## Konsekuensi Keterlambatan\n\nLaporan yang terlambat akan mempengaruhi **KY-Credits** dan proses perpanjangan kontrak Trainer.",
-      "tags": ["administrasi", "laporan", "trainer", "bulanan", "sop"],
-      "last_updated": "2026-04-30T16:00:00Z"
+      "content": "# Panduan Pelaksanaan Hybrid Camp\n\nUntuk program spesial *Hybrid Robotics Camp* (seperti project perakitan tank kayu), format kelas dirancang padat dan interaktif.\n\n**Struktur Kurikulum:**\nProgram ini difinalisasi menjadi **5 kali pertemuan** (bukan 10). Trainer harus memastikan target capaian setiap pertemuan terpenuhi, mulai dari pengenalan komponen mekanik hingga integrasi *coding* di pertemuan terakhir.",
+      "tags": ["camp", "robotics", "hybrid", "kurikulum"],
+      "last_updated": "2026-04-10T09:00:00Z"
+    },
+    {
+      "id": "doc-110",
+      "title": "Onboarding: Alur Kerja Divisi Creative",
+      "category": "SOP & Operasional",
+      "author": "Sylvia Syamira Putri",
+      "content": "# Alur Kerja Creative Intern\n\nSelamat datang di tim Creative!\n\nSemua *request* desain (untuk *feed* IG, promosi kelas, atau aset *event*) akan masuk melalui Trello *board*. \n\n*Head Intern* akan membagikan *task* setiap hari Senin. Pastikan aset desain final diunggah ke Google Drive dengan format penamaan folder `Bulan_Tahun_NamaProject` sebelum dipindahkan statusnya ke `Ready for Review`.",
+      "tags": ["creative", "intern", "onboarding", "alur-kerja"],
+      "last_updated": "2026-04-22T14:15:00Z"
     }
   ]
 }
